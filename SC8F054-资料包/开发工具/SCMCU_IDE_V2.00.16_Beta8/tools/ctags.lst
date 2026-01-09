@@ -1,0 +1,38 @@
+!_TAG_FILE_FORMAT	2	/extended format; --format=1 will not append ;" to lines/
+!_TAG_FILE_SORTED	0	/0=unsorted, 1=sorted, 2=foldcase/
+!_TAG_PROGRAM_AUTHOR	Darren Hiebert	/dhiebert@users.sourceforge.net/
+!_TAG_PROGRAM_NAME	Exuberant Ctags	//
+!_TAG_PROGRAM_URL	http://ctags.sourceforge.net	/official site/
+!_TAG_PROGRAM_VERSION	5.8	//
+KEY1	D:\桌面\M240124-1\main.c	5;"	d	file:
+KEY2	D:\桌面\M240124-1\main.c	6;"	d	file:
+KEY3	D:\桌面\M240124-1\main.c	7;"	d	file:
+KEY4	D:\桌面\M240124-1\main.c	8;"	d	file:
+LED4	D:\桌面\M240124-1\main.c	10;"	d	file:
+LED_W	D:\桌面\M240124-1\main.c	12;"	d	file:
+LED_Y	D:\桌面\M240124-1\main.c	13;"	d	file:
+MainTime	D:\桌面\M240124-1\main.c	/^volatile unsigned char MainTime = 0;$/;"	v
+B_MainLoop	D:\桌面\M240124-1\main.c	/^volatile bit	B_MainLoop,B_OnOff;$/;"	v
+B_OnOff	D:\桌面\M240124-1\main.c	/^volatile bit	B_MainLoop,B_OnOff;$/;"	v
+Sys_Init	D:\桌面\M240124-1\main.c	/^void Sys_Init()$/;"	f
+main	D:\桌面\M240124-1\main.c	/^void main(void)$/;"	f
+Isr_Timer	D:\桌面\M240124-1\main.c	/^void interrupt Isr_Timer()$/;"	f
+Key1_cnt	D:\桌面\M240124-1\main.c	/^u8 Key1_cnt = 0;$/;"	v
+Key2_cnt	D:\桌面\M240124-1\main.c	/^u8 Key2_cnt = 0;$/;"	v
+Key3_cnt	D:\桌面\M240124-1\main.c	/^u8 Key3_cnt = 0;$/;"	v
+Key4_cnt	D:\桌面\M240124-1\main.c	/^u8 Key4_cnt = 0;$/;"	v
+Key2_Short_press	D:\桌面\M240124-1\main.c	/^ubit Key2_Short_press = 0;$/;"	v
+Key4_Short_press	D:\桌面\M240124-1\main.c	/^ubit Key4_Short_press = 0;$/;"	v
+Sys_ON_OFF	D:\桌面\M240124-1\main.c	/^ubit Sys_ON_OFF = 0;$/;"	v
+LED_Color_Gradation	D:\桌面\M240124-1\main.c	/^u8 LED_Color_Gradation  = 10;			\/\/色温亮度$/;"	v
+LED_Mode	D:\桌面\M240124-1\main.c	/^u8 LED_Mode = 0;						\/\/色温 0黄白，1白PWM3，2黄PWM2$/;"	v
+Next_LED_Mode	D:\桌面\M240124-1\main.c	/^u8 Next_LED_Mode = 0;$/;"	v
+PWM2_PWM3_duty	D:\桌面\M240124-1\main.c	/^u8 PWM2_PWM3_duty = 100;$/;"	v
+PWM_change_Speed	D:\桌面\M240124-1\main.c	/^u8 PWM_change_Speed = 99;$/;"	v
+Key_Click	D:\桌面\M240124-1\main.c	/^ubit Key_Click = 0;$/;"	v
+Key_Scan	D:\桌面\M240124-1\main.c	/^void Key_Scan()			\/\/4ms$/;"	f
+PWM_Adjust	D:\桌面\M240124-1\main.c	/^void PWM_Adjust()$/;"	f
+LED_Mode_Scan	D:\桌面\M240124-1\main.c	/^void LED_Mode_Scan()$/;"	f
+LED_Lum_chang	D:\桌面\M240124-1\main.c	/^void LED_Lum_chang()\/\/亮度扫描$/;"	f
+Timer_Init	D:\桌面\M240124-1\Timer.c	/^void Timer_Init(void)$/;"	f
+PWM_Init	D:\桌面\M240124-1\pwm.c	/^void PWM_Init(void)$/;"	f

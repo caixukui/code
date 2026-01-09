@@ -1,0 +1,1 @@
+ SC8F054_Sleep_Demo.d  SC8F054_Sleep_Demo.p1:  C:/Users/17612/Desktop/基础卷发棒/SC8F054-资料包/例程DemoCode/SC8F054_DEMO_C/SC8F054_DEMO_C/SC8F054_Sleep_Demo/SC8F054_Sleep_Demo.c

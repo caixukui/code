@@ -1,0 +1,10 @@
+Warning[165]:	D:\wxchat\xwechat_files\wxid_y9zv78kbsb4x22_9c1d\msg\file\2025-12\SCMCU_IDE_V2.00.16\data\include\sc_chip_select.h	µÚ118ÐÐ	#include filename "D:\wxchat\xwechat_files\wxid_y9zv78kbsb4x22_9c1d\msg\file\2025-12\SCMCU_IDE_V2.00.16\data\include\sc8f054.h" does not match actual name (check upper/lower case)
+
+Memory Summary:
+    Program space        used    5Dh (    93) of   800h words   (  4.5%)
+    Data space           used     5h (     5) of    A0h bytes   (  3.1%)
+    EEPROM space         None available
+    Data stack space     used     0h (     0) of    50h bytes   (  0.0%)
+    Configuration bits   used     0h (     0) of     2h words   (  0.0%)
+    ID Location space    used     0h (     0) of     4h bytes   (  0.0%)
+

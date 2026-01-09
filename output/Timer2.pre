@@ -1,0 +1,38 @@
+
+# 1 "C:\Users\17612\Desktop\»ù´¡¾í·¢°ô\»ù´¡¾í·¢°ô\Timer2.c"
+
+# 9
+void interrupt Timer_Isr()
+{
+if(TMR2IF)
+{
+TMR2IF = 0;
+
+}
+}
+
+# 25
+void timer_init()
+{
+asm("nop");
+asm("clrwdt");
+INTCON = 0;
+OSCCON = 0x72;
+OPTION_REG = 0x00;
+asm("clrwdt");
+
+WPUB = 0B00111000;
+WPDB = 0B00000000;
+TRISB = 0B00111000;
+PORTB = 0B00000000;
+
+# 69
+PR2 = 249;
+TMR2IF = 0;
+TMR2IE = 1;
+
+T2CON = 0B00000101;
+
+INTCON = 0XC0;
+
+}

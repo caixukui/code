@@ -1,0 +1,26 @@
+Warning[165]:	D:\wxchat\xwechat_files\wxid_y9zv78kbsb4x22_9c1d\msg\file\2025-12\SCMCU_IDE_V2.00.16\data\include\sc_chip_select.h	第118行	#include filename "D:\wxchat\xwechat_files\wxid_y9zv78kbsb4x22_9c1d\msg\file\2025-12\SCMCU_IDE_V2.00.16\data\include\sc8f054.h" does not match actual name (check upper/lower case)
+Warning[368]:	C:\Users\17612\Desktop\基础卷发棒\基础卷发棒\SC8F052_IO_C.c	第132行	array dimension on "pair[]" ignored
+Warning[373]:	C:\Users\17612\Desktop\基础卷发棒\基础卷发棒\SC8F052_IO_C.c	第217行	implicit signed to unsigned conversion
+Warning[752]:	C:\Users\17612\Desktop\基础卷发棒\基础卷发棒\SC8F052_IO_C.c	第154行	conversion to shorter data type
+Warning[752]:	C:\Users\17612\Desktop\基础卷发棒\基础卷发棒\SC8F052_IO_C.c	第156行	conversion to shorter data type
+Warning[752]:	C:\Users\17612\Desktop\基础卷发棒\基础卷发棒\SC8F052_IO_C.c	第158行	conversion to shorter data type
+Warning[752]:	C:\Users\17612\Desktop\基础卷发棒\基础卷发棒\SC8F052_IO_C.c	第160行	conversion to shorter data type
+Warning[752]:	C:\Users\17612\Desktop\基础卷发棒\基础卷发棒\SC8F052_IO_C.c	第162行	conversion to shorter data type
+Warning[752]:	C:\Users\17612\Desktop\基础卷发棒\基础卷发棒\SC8F052_IO_C.c	第164行	conversion to shorter data type
+Warning[752]:	C:\Users\17612\Desktop\基础卷发棒\基础卷发棒\SC8F052_IO_C.c	第172行	conversion to shorter data type
+Warning[752]:	C:\Users\17612\Desktop\基础卷发棒\基础卷发棒\SC8F052_IO_C.c	第174行	conversion to shorter data type
+Warning[752]:	C:\Users\17612\Desktop\基础卷发棒\基础卷发棒\SC8F052_IO_C.c	第176行	conversion to shorter data type
+Warning[752]:	C:\Users\17612\Desktop\基础卷发棒\基础卷发棒\SC8F052_IO_C.c	第178行	conversion to shorter data type
+Warning[752]:	C:\Users\17612\Desktop\基础卷发棒\基础卷发棒\SC8F052_IO_C.c	第180行	conversion to shorter data type
+Warning[752]:	C:\Users\17612\Desktop\基础卷发棒\基础卷发棒\SC8F052_IO_C.c	第182行	conversion to shorter data type
+Warning[752]:	C:\Users\17612\Desktop\基础卷发棒\基础卷发棒\SC8F052_IO_C.c	第267行	conversion to shorter data type
+Warning[752]:	C:\Users\17612\Desktop\基础卷发棒\基础卷发棒\SC8F052_IO_C.c	第272行	conversion to shorter data type
+
+Memory Summary:
+    Program space        used   1CAh (   458) of   800h words   ( 22.4%)
+    Data space           used    17h (    23) of    A0h bytes   ( 14.4%)
+    EEPROM space         None available
+    Data stack space     used     0h (     0) of    50h bytes   (  0.0%)
+    Configuration bits   used     0h (     0) of     2h words   (  0.0%)
+    ID Location space    used     0h (     0) of     4h bytes   (  0.0%)
+

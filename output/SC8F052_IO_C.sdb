@@ -1,0 +1,132 @@
+[p PRO_MODE GLOBOPT AUTOSTATIC PIC14 PICREGULAR PICMID SPACEOPT ]
+[d version 1.1 ]
+[d edition pro ]
+[d chip SC8F054 ]
+[d frameptr 6 ]
+"68 C:\Users\17612\Desktop\»ù´¡¾í·¢°ô\»ù´¡¾í·¢°ô\SC8F052_IO_C.c
+[v _main main `(v  1 e 1 0 ]
+"87
+[v _Update_System_Logic Update_System_Logic `(v  1 e 1 0 ]
+"132
+[v _Drive_Single_Segment Drive_Single_Segment `(v  1 e 1 0 ]
+"188
+[v _Timer_Isr Timer_Isr `II(v  1 e 1 0 ]
+"251
+[v _System_Init System_Init `(v  1 e 1 0 ]
+"62 D:\wxchat\xwechat_files\wxid_y9zv78kbsb4x22_9c1d\msg\file\2025-12\SCMCU_IDE_V2.00.16\data\sources\common\float.c
+[v ___ftpack __ftpack `(f  1 e 3 0 ]
+"86 D:\wxchat\xwechat_files\wxid_y9zv78kbsb4x22_9c1d\msg\file\2025-12\SCMCU_IDE_V2.00.16\data\sources\common\ftadd.c
+[v ___ftadd __ftadd `(f  1 e 3 0 ]
+"4 D:\wxchat\xwechat_files\wxid_y9zv78kbsb4x22_9c1d\msg\file\2025-12\SCMCU_IDE_V2.00.16\data\sources\common\Umul8.c
+[v ___bmul __bmul `(uc  1 e 1 0 ]
+"27 C:\Users\17612\Desktop\»ù´¡¾í·¢°ô\»ù´¡¾í·¢°ô\SC8F052_IO_C.c
+[v _sys_state sys_state `VEuc  1 e 1 0 ]
+"29
+[v _key_event key_event `VEuc  1 e 1 0 ]
+"31
+[v _disp_b disp_b `VEuc  1 e 1 0 ]
+[v _disp_s disp_s `VEuc  1 e 1 0 ]
+[v _disp_g disp_g `VEuc  1 e 1 0 ]
+"39
+[v _Pin_Map Pin_Map `DC[3][7][2]uc  1 e 42 0 ]
+"47
+[v _Seg_Code_Ext Seg_Code_Ext `DC[12]uc  1 e 12 0 ]
+"6 D:\wxchat\xwechat_files\wxid_y9zv78kbsb4x22_9c1d\msg\file\2025-12\SCMCU_IDE_V2.00.16\data\include\sc8f054.h
+[v _OPTION_REG OPTION_REG `VEuc  1 e 1 @1 ]
+"10
+[v _TRISB TRISB `VEuc  1 e 1 @5 ]
+"11
+[v _PORTB PORTB `VEuc  1 e 1 @6 ]
+"13
+[v _WPUB WPUB `VEuc  1 e 1 @8 ]
+"16
+[v _INTCON INTCON `VEuc  1 e 1 @11 ]
+"22
+[v _PR2 PR2 `VEuc  1 e 1 @17 ]
+"24
+[v _T2CON T2CON `VEuc  1 e 1 @19 ]
+"25
+[v _OSCCON OSCCON `VEuc  1 e 1 @20 ]
+"38
+[v _TRISA TRISA `VEuc  1 e 1 @133 ]
+"39
+[v _PORTA PORTA `VEuc  1 e 1 @134 ]
+"88
+[v _RB4 RB4 `VEb  1 e 0 @52 ]
+"90
+[v _RB2 RB2 `VEb  1 e 0 @50 ]
+"91
+[v _RB1 RB1 `VEb  1 e 0 @49 ]
+"92
+[v _RB0 RB0 `VEb  1 e 0 @48 ]
+"148
+[v _TMR2IF TMR2IF `VEb  1 e 0 @105 ]
+"155
+[v _TMR2IE TMR2IE `VEb  1 e 0 @113 ]
+"251
+[v _RA4 RA4 `VEb  1 e 0 @1076 ]
+"253
+[v _RA2 RA2 `VEb  1 e 0 @1074 ]
+"254
+[v _RA1 RA1 `VEb  1 e 0 @1073 ]
+"255
+[v _RA0 RA0 `VEb  1 e 0 @1072 ]
+"68 C:\Users\17612\Desktop\»ù´¡¾í·¢°ô\»ù´¡¾í·¢°ô\SC8F052_IO_C.c
+[v _main main `(v  1 e 1 0 ]
+{
+"82
+} 0
+"87
+[v _Update_System_Logic Update_System_Logic `(v  1 e 1 0 ]
+{
+"126
+} 0
+"251
+[v _System_Init System_Init `(v  1 e 1 0 ]
+{
+"276
+} 0
+"188
+[v _Timer_Isr Timer_Isr `II(v  1 e 1 0 ]
+{
+"217
+[v Timer_Isr@k_current k_current `uc  1 a 1 10 ]
+"195
+[v Timer_Isr@current_val current_val `uc  1 a 1 9 ]
+"193
+[v Timer_Isr@dig dig `uc  1 s 1 dig ]
+"194
+[v Timer_Isr@seg seg `uc  1 s 1 seg ]
+"215
+[v Timer_Isr@k_state k_state `uc  1 s 1 k_state ]
+"216
+[v Timer_Isr@k_timer k_timer `ui  1 s 2 k_timer ]
+"250
+} 0
+"4 D:\wxchat\xwechat_files\wxid_y9zv78kbsb4x22_9c1d\msg\file\2025-12\SCMCU_IDE_V2.00.16\data\sources\common\Umul8.c
+[v ___bmul __bmul `(uc  1 e 1 0 ]
+{
+[v ___bmul@multiplier multiplier `uc  1 a 1 wreg ]
+"6
+[v ___bmul@product product `uc  1 a 1 1 ]
+"4
+[v ___bmul@multiplier multiplier `uc  1 a 1 wreg ]
+[v ___bmul@multiplicand multiplicand `uc  1 p 1 0 ]
+"6
+[v ___bmul@multiplier multiplier `uc  1 a 1 2 ]
+"51
+} 0
+"132 C:\Users\17612\Desktop\»ù´¡¾í·¢°ô\»ù´¡¾í·¢°ô\SC8F052_IO_C.c
+[v _Drive_Single_Segment Drive_Single_Segment `(v  1 e 1 0 ]
+{
+[v Drive_Single_Segment@pair pair `*.24DCuc  1 a 1 wreg ]
+"144
+[v Drive_Single_Segment@l l `uc  1 a 1 1 ]
+"142
+[v Drive_Single_Segment@h h `uc  1 a 1 0 ]
+"132
+[v Drive_Single_Segment@pair pair `*.24DCuc  1 a 1 wreg ]
+"136
+[v Drive_Single_Segment@pair pair `*.24DCuc  1 a 1 2 ]
+"186
+} 0

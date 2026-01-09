@@ -1,0 +1,1 @@
+ SC8F052_IO_C.d  SC8F052_IO_C.p1:  C:/Users/17612/Desktop/»ù´¡¾í·¢°ô/»ù´¡¾í·¢°ô/SC8F052_IO_C.c
